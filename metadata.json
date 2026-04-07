@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Anime Stream Player",
+  "description": "A modern, feature-rich anime video player built with Vue 3 and Tailwind CSS.",
+  "requestFramePermissions": []
+}
